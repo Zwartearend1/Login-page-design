@@ -1,0 +1,173 @@
+*{
+    margin:0;
+    padding:0;
+    text-decoration: none;
+    list-style: none;
+}
+header{
+    height:100vh;
+    width: 100vw;
+    background-image: url(bg\ sfiha.JPG);
+    background-size: cover;
+}
+.navbar{
+    position:fixed;
+    margin: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: rgba(255, 255, 255, 0.116);
+    height: 12.5%;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 8px 32px rgba(153, 143, 143, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+    
+}
+.navbar a{
+    color: rgb(212, 220, 224);
+}
+.navbar a:hover{
+    transform: rotateY('-3px');
+    box-shadow: 0 8px 20px;
+}
+.navbar .logo{
+    font-size: 30px;
+    font-weight: bold;
+    color:rgb(193, 19, 19);
+    padding-left: 90px;
+}
+.navbar .menu ul{
+    display: flex;
+    font-size: 18.5px;
+    gap:15px;
+}
+.navbar .menu ul li{
+    margin:0 10px;
+    padding: 15px;
+}
+.navbar .menu ul li.active a{
+    color: rgb(196, 34, 34);
+}
+.container {
+    position: absolute;
+    top: 16%;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 40px;
+    text-shadow: 0px 0px 20px rgb(55, 109, 180),
+                 0px 0px 30px rgb(55, 109, 180),
+                 0px 0px 50px rgb(55, 109, 180),
+                 0px 0px 90px rgb(55, 109, 180);
+    font-style: italic;
+}
+
+
+
+.container-1{
+    position: absolute;
+    top: 26%;
+    text-align: center;
+    justify-content: center;
+    width: 250px;
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+    border:1px solide rgba(255, 255, 255, 0.4);
+    box-shadow: 0 25px 45px rgba(255, 255, 255, 0.4);
+    padding: 30px;
+    left:481px;
+}
+
+
+.container-1 h2{
+    color:azure;
+    font-size: 35px;
+    text-align: center;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+    text-shadow: 0 2px 4px rgba(255, 255, 255, 0.2);
+}
+.input-group{
+    margin-bottom: 20px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    margin:center;
+}
+.input-group input{
+    width: center;
+    padding: 10px 50px;
+    background-color: rgba(254, 255, 255, 0.208);
+    border: none;
+    outline: none;
+    border-radius: 35px;
+    transition: all 0.3s ease;
+}
+.input-group label{
+    position: relative;
+    font-size: 16.5px;
+}
+
+
+
+.remember-forget{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 5px;
+}
+.remember-forget label{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+.remember-forget input{
+    margin-right: 10px;
+    accent-color: white;
+}
+.remember-forget a{
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.remember-forget a :hover{
+    text-decoration: underline;
+}
+.login-btn{
+    width: 100%;
+    padding: 12px;
+    background-color: rgba(255, 255, 255, 0.3);
+    border: none;
+    outline: none;
+    border-radius: 35px;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0, 0.1);
+}
+.login-btn:hover{
+    background-color: rgba(255, 255, 255, 0.4);
+    transform: rotateY('-3px');
+    box-shadow: 0 8px 20px;
+}
+.register-link{
+    text-align: center;
+    margin-top: 25px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 17px;
+}
+.register-link a {
+    color: rgb(217, 7, 7);
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+
+}
+.register-link a:hover{
+    text-decoration: underline;
+}
